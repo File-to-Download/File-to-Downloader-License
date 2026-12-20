@@ -1,7 +1,6 @@
+import sitemap from '@astrojs/sitemap'
 import robots from 'astro-robots'
 import { defineConfig } from 'astro/config'
-
-import sitemap from '@astrojs/sitemap'
 
 export default defineConfig({
 	site: 'https://license.fileto.download',

@@ -11,7 +11,7 @@
 		"preview": "astro preview",
 		"prepare": "astro sync",
 		"typecheck": "astro check",
-		"format": "prettier --write ."
+		"format": "vp fmt"
 	},
 	"dependencies": {
 		"astro": "^7.5.2",
@@ -23,7 +23,6 @@
 		"@trivago/prettier-plugin-sort-imports": "^7.0.0",
 		"astro-robots": "^2.3.1",
 		"copyfiles": "^2.4.1",
-		"prettier": "^3.10.3",
-		"prettier-plugin-astro": "^1.1.2"
+		"vite-plus": "^1.11.1"
 	}
 }
