@@ -1,0 +1,6 @@
+*.config.js linguist-vendored
+*.config.[cm]js linguist-vendored
+*.config.ts linguist-vendored
+*.config.[cm]ts linguist-vendored
+
+src/** linguist-documentation=false

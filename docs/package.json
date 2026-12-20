@@ -1,0 +1,29 @@
+{
+	"name": "f2dl-docs",
+	"private": true,
+	"description": "File to Downloader License",
+	"license": "File-to-Downloader",
+	"author": "ShIroRRen",
+	"type": "module",
+	"scripts": {
+		"dev": "astro dev",
+		"build": "astro build && copyfiles -f \"../LICENSE*.txt\" dist/",
+		"preview": "astro preview",
+		"prepare": "astro sync",
+		"typecheck": "astro check",
+		"format": "prettier --write ."
+	},
+	"dependencies": {
+		"astro": "^7.5.2",
+		"astro-seo": "^1.2.0",
+		"water.css": "^2.1.1"
+	},
+	"devDependencies": {
+		"@astrojs/sitemap": "^3.7.8",
+		"@trivago/prettier-plugin-sort-imports": "^7.0.0",
+		"astro-robots": "^2.3.1",
+		"copyfiles": "^2.4.1",
+		"prettier": "^3.10.3",
+		"prettier-plugin-astro": "^1.1.2"
+	}
+}

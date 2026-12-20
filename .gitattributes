@@ -1,0 +1,8 @@
+* text=lf
+
+*.mdx linguist-documentation
+
+*.bat eol=crlf
+*.cmd eol=crlf
+*.ps1 eol=crlf
+*.vbs eol=crlf
